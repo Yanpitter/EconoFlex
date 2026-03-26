@@ -1,16 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#6200EE</color>
-    <color name="purple_700">#3700B3</color>
-    <color name="teal_200">#03DAC5</color>
-    <color name="teal_700">#018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
-    <color name="azul_escuro">#2E62A6</color>
-    <color name="azul_claro">#3098D9</color>
-    <color name="verde_claro">#92BF4E</color>
-    <color name="verde_escuro">#61A656</color>
-    <color name="amarelo_gasolina">#FBC02D</color>
+    <color name="azul_econoflex">#2D6DA6</color> <color name="verde_econoflex">#55A946</color> <color name="fundo_app">#FAFAFA</color> <color name="texto_principal">#202124</color> <color name="texto_secundario">#5F6368</color> <color name="bg_resultado_alcool">#E8F5E9</color> <color name="bg_resultado_gasolina">#FFF8E1</color> <color name="amarelo_gasolina_forte">#FBC02D</color>
 </resources>
